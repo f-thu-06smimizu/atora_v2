@@ -24,3 +24,6 @@ Atora v2 - 思考の集積ログ
 DB設計におけるテーブル間の紐付け（user_id）の重要性を学習しました。
 URL: https://atora2026.sakura.ne.jp/atora/input.php
 
+- DB設計・フォルダ分けをしようとしたところ、抜け出せなくなったため、作り替えました。
+- 課題提出に必要な機能の実装に注力してるため、卒制用に急ぎ寄せていきます。↓ぬまる前の管理画面
+<img width="1470" height="956" alt="旧管理画面" src="https://github.com/user-attachments/assets/5bb04292-1bed-4833-996f-8b4f2e79fee8" />
